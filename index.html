@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Comuni — Tu comunidad, en un solo lugar</title>
+  <meta name="description" content="Comuni conecta a personas y organizaciones para compartir avisos, coordinar eventos y cuidar juntos su sector." />
+  <link rel="icon" type="image/svg+xml" href="./assets/img/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="#top" class="logo">
+        <span class="logo-mark">
+          <svg viewBox="0 0 40 40" width="20" height="20" fill="none">
+            <circle cx="20" cy="20" r="12.5" stroke="#1B3A5C" stroke-opacity="0.38" stroke-width="5" />
+            <circle cx="20" cy="20" r="12.5" stroke="#fff" stroke-width="5" pathLength="100" stroke-dasharray="50 50" stroke-dashoffset="-50" />
+          </svg>
+        </span>
+        Comuni
+      </a>
+
+      <nav class="nav-links">
+        <a href="#funciones">Funciones</a>
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#organizaciones">Organizaciones</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#organizaciones" class="btn btn-secondary-outline">Para organizaciones</a>
+        <a href="#contacto" class="btn btn-primary">Únete a Comuni</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#funciones">Funciones</a>
+    <a href="#como-funciona">Cómo funciona</a>
+    <a href="#organizaciones">Organizaciones</a>
+    <a href="#contacto">Contacto</a>
+    <a href="#contacto" class="btn btn-primary">Únete a Comuni</a>
+  </div>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <img src="./assets/img/bg-water.png" alt="" class="hero-wash" />
+      <div class="container">
+        <div class="hero-content" data-reveal>
+          <span class="eyebrow">Comunidad, cerca de ti</span>
+          <h1>Todo tu <span>barrio</span>, en un solo lugar.</h1>
+          <p>
+            Comuni conecta a personas y organizaciones para compartir novedades, coordinar
+            eventos y cuidar juntos su sector — sin perder ni un aviso en el camino.
+          </p>
+          <div class="hero-actions">
+            <a href="#funciones" class="btn btn-primary">Explorar funciones</a>
+            <a href="#organizaciones" class="btn btn-secondary-outline">Soy una organización</a>
+          </div>
+          <ul class="hero-pills">
+            <li>Comunidades cercanas</li>
+            <li>Eventos</li>
+            <li>Formularios</li>
+            <li>Publicaciones</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" data-reveal>
+          <img src="./assets/img/whale-hero.png" alt="Ilustración de una ballena, mascota de Comuni" />
+          <div class="hero-visual-badge">
+            <span class="dot"></span>
+            <span>
+              Nuevo evento cerca de ti
+              <span class="muted">Feria del barrio · sábado</span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features" id="funciones">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <span class="eyebrow">Funciones</span>
+          <h2>Todo lo que tu comunidad necesita</h2>
+          <p>Desde reportar un aviso hasta organizar un evento completo: Comuni reúne cada herramienta en una sola app.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card" data-reveal>
+            <div class="feature-icon" style="background: color-mix(in srgb, var(--color-primary) 16%, white); color: var(--color-primary-dark);">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="12" cy="4.5" r="2.5" stroke="currentColor" stroke-width="1.8"/>
+                <circle cx="4.5" cy="17" r="2.5" stroke="currentColor" stroke-width="1.8"/>
+                <circle cx="19.5" cy="17" r="2.5" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M12 7V12M12 12L6.2 15M12 12L17.8 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Comunidades cercanas</h3>
+            <p>Descubre y únete a las comunidades de tu sector, o crea la tuya si representas a una organización.</p>
+          </article>
+
+          <article class="feature-card" data-reveal>
+            <div class="feature-icon" style="background: color-mix(in srgb, var(--color-secondary) 14%, white); color: var(--color-secondary);">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="4" y="5" width="16" height="15" rx="2" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M4 9.5H20" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M8 3V6.5M16 3V6.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="M8 13.5H8.01M12 13.5H12.01M16 13.5H16.01M8 17H8.01M12 17H12.01" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Eventos</h3>
+            <p>Organiza actividades, ubícalas en el mapa e invita a las comunidades correctas en pocos pasos.</p>
+          </article>
+
+          <article class="feature-card" data-reveal>
+            <div class="feature-icon" style="background: var(--color-success-bg); color: var(--color-primary-dark);">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="5" y="3" width="14" height="18" rx="2" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M8.5 8H15.5M8.5 12H15.5M8.5 16H12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Formularios</h3>
+            <p>Crea formularios por pasos, vincúlalos a un evento y revisa todas las respuestas en un solo lugar.</p>
+          </article>
+
+          <article class="feature-card" data-reveal>
+            <div class="feature-icon" style="background: color-mix(in srgb, var(--color-pink) 14%, white); color: var(--color-pink);">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M4 20L4.8 16.5C4.86 16.24 4.99 16 5.18 15.81L15.5 5.5C16.3 4.7 17.6 4.7 18.4 5.5L18.5 5.6C19.3 6.4 19.3 7.7 18.5 8.5L8.19 18.82C8 19.01 7.76 19.14 7.5 19.2L4 20Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                <path d="M14 7L17 10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Publicaciones y avisos</h3>
+            <p>Comparte novedades con tu comunidad, y reacciona o comenta las publicaciones de los demás.</p>
+          </article>
+
+          <article class="feature-card" data-reveal>
+            <div class="feature-icon" style="background: var(--color-warning-bg); color: var(--color-warning);">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 3C10.067 3 8.5 4.567 8.5 6.5V10.5C8.5 11.5 8.1 12.4 7.4 13.1L6.3 14.2C5.7 14.8 6.1 15.8 7 15.8H17C17.9 15.8 18.3 14.8 17.7 14.2L16.6 13.1C15.9 12.4 15.5 11.5 15.5 10.5V6.5C15.5 4.567 13.933 3 12 3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                <path d="M10 18.5C10.2 19.6 11 20.5 12 20.5C13 20.5 13.8 19.6 14 18.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Notificaciones</h3>
+            <p>Entérate al instante de nuevos eventos, avisos y respuestas, sin tener que revisar todo el rato.</p>
+          </article>
+
+          <article class="feature-card" data-reveal>
+            <div class="feature-icon" style="background: color-mix(in srgb, var(--color-error) 12%, white); color: var(--color-error);">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 3C8.5 3 6.5 5.5 6.5 8.5C6.5 10.5 7.5 11.8 8.5 12.8C9.2 13.5 9.5 14 9.6 15H14.4C14.5 14 14.8 13.5 15.5 12.8C16.5 11.8 17.5 10.5 17.5 8.5C17.5 5.5 15.5 3 12 3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                <path d="M9 18H15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="M10 21H14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Cápsulas informativas</h3>
+            <p>Descubre datos curiosos de tu entorno y tu sector mientras te mantienes conectado con tu comunidad.</p>
+          </article>
+        </div>
+
+        <div class="capsules-showcase" data-reveal>
+          <div class="capsules-showcase-head">
+            <h3>Así se ven las cápsulas informativas</h3>
+            <p>Un vistazo rápido a la naturaleza de tu sector, directo en tu feed.</p>
+          </div>
+          <div class="capsule-grid">
+            <a class="capsule-card" href="https://mondodelgiardino.com/en/araucaria-araucana/" target="_blank" rel="noopener noreferrer">
+              <img src="./assets/img/cap-araucaria.jpg" alt="Piñones de araucaria araucana" loading="lazy" />
+              <div class="capsule-card-body">
+                <span>Sabías qué</span>
+                <h4>Araucaria araucana</h4>
+                <p>Es Monumento Natural en Chile desde 1976, lo que prohíbe su tala. Puede vivir más de 1.000 años, y sus piñones fueron durante siglos un alimento base para el pueblo pehuenche.</p>
+              </div>
+            </a>
+            <a class="capsule-card" href="https://www.ifop.cl/recursos/cephalorhynchus-eutropia/" target="_blank" rel="noopener noreferrer">
+              <img src="./assets/img/cap-tonina.jpg" alt="Delfín chileno o tonina negra saltando en el mar" loading="lazy" />
+              <div class="capsule-card-body">
+                <span>Sabías qué</span>
+                <h4>Delfines costeros</h4>
+                <p>El delfín chileno, o "tonina negra", es el único cetáceo que existe exclusivamente en Chile y no se encuentra en ningún otro lugar del mundo. Es pequeño y tímido, mide poco más de 1,6 metros y vive en bahías, fiordos y canales del sur.</p>
+              </div>
+            </a>
+            <a class="capsule-card" href="https://highmountainla.com/en/exploring-in-atacama-desert-the-highest-volcano-in-the-world-ojos-del-salado/" target="_blank" rel="noopener noreferrer">
+              <img src="./assets/img/cap-salado.jpg" alt="Volcán Ojos del Salado reflejado en una laguna del Atacama" loading="lazy" />
+              <div class="capsule-card-body">
+                <span>Sabías qué</span>
+                <h4>Cordillera de los Andes</h4>
+                <p>El Ojos del Salado, en la Región de Atacama, es el volcán más alto del mundo con 6.893 metros. En su cráter guarda el lago a mayor altitud del planeta, a 6.390 metros, junto al lugar más árido de la Tierra.</p>
+              </div>
+            </a>
+            <a class="capsule-card" href="https://laderasur.com/articulo/cotorra-argentina-la-invitada-de-piedra-de-las-ciudades-chilenas/" target="_blank" rel="noopener noreferrer">
+              <img src="./assets/img/cap-cotorra.jpg" alt="Cotorra argentina posada en un árbol" loading="lazy" />
+              <div class="capsule-card-body">
+                <span>Sabías qué</span>
+                <h4>Aves urbanas</h4>
+                <p>La cotorra argentina es el único loro, entre más de 350 especies del mundo, capaz de construir su propio nido con ramas. En Santiago sus colonias pueden formar estructuras de hasta 200 kilos y 15 metros de altura en árboles y postes.</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="how" id="como-funciona">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <span class="eyebrow">Cómo funciona</span>
+          <h2>Tres pasos y ya eres parte</h2>
+          <p>Comuni te muestra lo que pasa cerca de ti desde el primer minuto.</p>
+        </div>
+
+        <div class="how-steps">
+          <div class="how-step" data-reveal>
+            <div class="how-step-number">1</div>
+            <h3>Encuentra tu sector</h3>
+            <p>Cuéntanos qué sector te interesa cuidar y te mostramos las comunidades cercanas a ti.</p>
+          </div>
+          <div class="how-step" data-reveal>
+            <div class="how-step-number">2</div>
+            <h3>Únete y participa</h3>
+            <p>Súmate a las comunidades que te interesan, revisa eventos, responde formularios y comenta publicaciones.</p>
+          </div>
+          <div class="how-step" data-reveal>
+            <div class="how-step-number">3</div>
+            <h3>Mantente al tanto</h3>
+            <p>Recibe notificaciones al instante para no perderte nada de lo que pasa en tu comunidad.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mission / territory -->
+    <section class="mission">
+      <div class="container">
+        <div class="mission-text" data-reveal>
+          <span class="eyebrow">Nuestro territorio</span>
+          <h2>Comunidades que cuidan lo que las rodea</h2>
+          <p>
+            Cada comunidad en Comuni está ligada a un sector real: un barrio, una junta de
+            vecinos, un territorio. Por eso, junto con avisos y eventos, también compartimos
+            pequeñas cápsulas sobre la naturaleza que nos rodea — para conocer mejor el lugar
+            que cuidamos juntos.
+          </p>
+        </div>
+        <div class="mission-visual" data-reveal>
+          <img class="main" src="./assets/img/img-andes.png" alt="Cordillera de los Andes" loading="lazy" />
+          <div class="float-card">
+            <img src="./assets/img/img-community.png" alt="Ilustración de una comunidad de personas, mascotas y plantas" loading="lazy" />
+            <span>Tu comunidad</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Audience split -->
+    <section class="audience" id="organizaciones">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <span class="eyebrow">Dos formas de usar Comuni</span>
+          <h2>Hecho para personas y para organizaciones</h2>
+          <p>Cada perfil tiene sus propias herramientas, pero comparten el mismo lugar de encuentro.</p>
+        </div>
+
+        <div class="audience-grid">
+          <div class="audience-card neighbors" data-reveal>
+            <img class="audience-card-image" src="./assets/img/img-community.png" alt="Ilustración de una comunidad de personas, mascotas y plantas" loading="lazy" />
+            <div class="audience-card-body">
+            <span class="audience-tag">Personas</span>
+            <h3>Participa de tu comunidad</h3>
+            <p>Únete a comunidades y eventos. Reporta avisos y crea publicaciones para tu sector.</p>
+            <ul class="audience-list">
+              <li>
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" fill="var(--color-secondary)"/><path d="M6 10.3L8.5 12.8L14 7" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Únete a las comunidades cercanas a ti
+              </li>
+              <li>
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" fill="var(--color-secondary)"/><path d="M6 10.3L8.5 12.8L14 7" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Revisa eventos y responde formularios
+              </li>
+              <li>
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" fill="var(--color-secondary)"/><path d="M6 10.3L8.5 12.8L14 7" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Reacciona y comenta publicaciones
+              </li>
+              <li>
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" fill="var(--color-secondary)"/><path d="M6 10.3L8.5 12.8L14 7" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Recibe notificaciones al instante
+              </li>
+            </ul>
+            <a href="#contacto" class="btn btn-secondary-outline" data-tipo="Persona" style="border-color: var(--color-secondary); color: var(--color-secondary);">Quiero unirme</a>
+            </div>
+          </div>
+
+          <div class="audience-card orgs" data-reveal>
+            <img class="audience-card-image" src="./assets/img/img-araucarias.png" alt="Bosque de araucarias" loading="lazy" />
+            <div class="audience-card-body">
+            <span class="audience-tag">Organizaciones</span>
+            <h3>Administra tu comunidad</h3>
+            <p>Crea comunidades, realiza eventos y gestiona formularios de datos, todo desde un mismo panel.</p>
+            <ul class="audience-list">
+              <li>
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" fill="var(--color-primary)"/><path d="M6 10.3L8.5 12.8L14 7" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Crea y administra comunidades
+              </li>
+              <li>
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" fill="var(--color-primary)"/><path d="M6 10.3L8.5 12.8L14 7" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Invita a los miembros de tu equipo
+              </li>
+              <li>
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" fill="var(--color-primary)"/><path d="M6 10.3L8.5 12.8L14 7" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Publica eventos y formularios
+              </li>
+              <li>
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" fill="var(--color-primary)"/><path d="M6 10.3L8.5 12.8L14 7" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Revisa las respuestas en un solo lugar
+              </li>
+            </ul>
+            <a href="#contacto" class="btn btn-primary" data-tipo="Organización">Sumar mi organización</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Waitlist -->
+    <section class="waitlist" id="contacto">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <span class="eyebrow">Lista de espera</span>
+          <h2>Sé de los primeros en usar Comuni</h2>
+          <p>Cuéntanos quién eres y qué esperas de Comuni — te avisaremos apenas puedas sumarte.</p>
+        </div>
+
+        <form class="waitlist-card" data-reveal id="waitlistForm" action="https://formspree.io/f/mgogaagd" method="POST">
+          <div class="form-toggle" role="radiogroup" aria-label="¿Cómo quieres unirte?">
+            <label class="form-toggle-option">
+              <input type="radio" name="tipo" value="Persona" checked />
+              <span>Persona</span>
+            </label>
+            <label class="form-toggle-option">
+              <input type="radio" name="tipo" value="Organización" />
+              <span>Organización</span>
+            </label>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="wl-name" id="wl-name-label">Nombre</label>
+              <input id="wl-name" name="nombre" type="text" placeholder="Tu nombre" required />
+            </div>
+            <div class="form-group">
+              <label for="wl-email">Correo electrónico</label>
+              <input id="wl-email" name="email" type="email" placeholder="tu@correo.com" required />
+            </div>
+          </div>
+
+          <div class="form-group org-only" id="wl-org-group" hidden>
+            <label for="wl-org">Nombre de la organización</label>
+            <input id="wl-org" name="organizacion" type="text" placeholder="Ej: Junta de Vecinos Los Aromos" />
+          </div>
+
+          <div class="form-group">
+            <label for="wl-sector">Comuna o sector</label>
+            <input id="wl-sector" name="sector" type="text" placeholder="Ej: Ñuñoa, sector Plaza Egaña" />
+          </div>
+
+          <div class="form-group">
+            <label>¿Qué tipo de comunidad te interesa?</label>
+            <div class="chip-group" role="group" aria-label="¿Qué tipo de comunidad te interesa?" id="wl-categoria-group">
+              <label class="chip-option">
+                <input type="checkbox" name="tipo_comunidad" value="Medioambiente" />
+                <span>Medioambiente</span>
+              </label>
+              <label class="chip-option">
+                <input type="checkbox" name="tipo_comunidad" value="Educación" />
+                <span>Educación</span>
+              </label>
+              <label class="chip-option">
+                <input type="checkbox" name="tipo_comunidad" value="Salud y Bienestar" />
+                <span>Salud y Bienestar</span>
+              </label>
+              <label class="chip-option">
+                <input type="checkbox" name="tipo_comunidad" value="Deporte" />
+                <span>Deporte</span>
+              </label>
+              <label class="chip-option">
+                <input type="checkbox" name="tipo_comunidad" value="Cultura" />
+                <span>Cultura</span>
+              </label>
+              <label class="chip-option">
+                <input type="checkbox" name="tipo_comunidad" value="Tecnología" />
+                <span>Tecnología</span>
+              </label>
+              <label class="chip-option">
+                <input type="checkbox" name="tipo_comunidad" value="Voluntariado" />
+                <span>Voluntariado</span>
+              </label>
+              <label class="chip-option">
+                <input type="checkbox" name="tipo_comunidad" value="Otro" />
+                <span>Otro</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="wl-why">¿Por qué quieres unirte a Comuni? ¿Qué esperas encontrar?</label>
+            <textarea id="wl-why" name="motivo" rows="4" placeholder="Cuéntanos qué te gustaría lograr con Comuni..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary form-submit">Unirme a la lista de espera</button>
+          <p class="form-note">Solo usaremos tus datos para avisarte del lanzamiento. Nada de spam.</p>
+          <p class="form-status" id="waitlistStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#top" class="logo">
+            <span class="logo-mark">
+          <svg viewBox="0 0 40 40" width="20" height="20" fill="none">
+            <circle cx="20" cy="20" r="12.5" stroke="#1B3A5C" stroke-opacity="0.38" stroke-width="5" />
+            <circle cx="20" cy="20" r="12.5" stroke="#fff" stroke-width="5" pathLength="100" stroke-dasharray="50 50" stroke-dashoffset="-50" />
+          </svg>
+        </span>
+            Comuni
+          </a>
+          <p>La app que conecta a personas y organizaciones para cuidar juntos su sector.</p>
+        </div>
+
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4>Producto</h4>
+            <ul>
+              <li><a href="#funciones">Funciones</a></li>
+              <li><a href="#como-funciona">Cómo funciona</a></li>
+              <li><a href="#organizaciones">Organizaciones</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Comuni</h4>
+            <ul>
+              <li><a href="#contacto">Contacto</a></li>
+              <li><a href="#top">Volver arriba</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="year"></span> Comuni. Todos los derechos reservados.</span>
+        <span>Hecho para comunidades reales.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>
